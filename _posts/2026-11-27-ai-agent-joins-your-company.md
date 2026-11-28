@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What an AI agent needs to know before it can join your company"
+title: "Agents will run on your company's record. Who keeps it?"
 date: 2026-11-27
 description: "Notes from Databricks in Toronto, read alongside essays from a16z, Neo4j, LangChain and Block on shared knowledge, control and the manager's job"
 ---
