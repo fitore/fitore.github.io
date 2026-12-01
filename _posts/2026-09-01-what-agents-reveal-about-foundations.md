@@ -17,7 +17,7 @@ I've watched this play out from two directions this year: a merger between two e
 
 We've been working through a merger: two engineering organizations, two toolchains, and more than one answer to questions that used to feel obvious. Where does customer data live, who owns it, and which system gets the final say? The integration work itself is the easier part. The harder part is discovering which decisions made years ago are still holding, and which were never really decisions at all, just the path of least resistance repeated often enough that it started to look like architecture.
 
-A merger works as a stress test. It reveals foundations that stayed invisible while everything lived inside one environment, and it tests three of them.
+A merger works as a stress test. It reveals foundations that stayed invisible while everything lived inside one environment, and it tests three things the layers below depend on.
 
 **Shared meaning.** Some teams call this a canonical domain model; others call it an ontology. Either way, it is a shared understanding of what the business is. A schema can tell you that a customer has a name, an address and an identifier. An ontology tells you what a customer is, which states it can move through, which relationships it can take part in, and which actions are allowed at each stage. The distinction sounds academic until two organizations try to merge their systems and discover they have used the same word for different things. When the definitions exist, a merger becomes the work of reconciling two implementations of the same ideas: hard, but tractable. When they don't, the disagreement is about meaning, and no amount of implementation settles it.
 
@@ -70,8 +70,6 @@ Agents struggle in the places where the organization relied on shared understand
 ## Before the pressure arrives
 
 Foundations stay invisible until something applies pressure: growth, regulation, a reorganization, a merger, and now agents. Two questions do most of the work. Before you build, ask what level of governance makes the cost of being wrong acceptable. Before the pressure arrives, ask this: if you had to split this system in two tomorrow, where are the seams? If you can't answer that quickly, you may not have an architecture. You may have a history.
-
-*Co-written with Claude.*
 
 ---
 
