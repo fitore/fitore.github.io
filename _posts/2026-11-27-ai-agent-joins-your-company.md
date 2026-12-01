@@ -11,7 +11,7 @@ The argument I take from it runs like this. Models are becoming interchangeable,
 
 These notes come from the Databricks event in Toronto on 17 November and from what I read afterwards: essays from a16z, Neo4j, LangChain and Block. I don't use Databricks, so this isn't a pitch. The day was aimed at the executives who set budgets rather than the people who do the work, so the inner workings stayed at a high level and vendor lock-in didn't come up. The essays filled in more of the mechanism and raised the lock-in question. Most of the numbers come from the vendors themselves, and I say so where it matters. Product detail is in the appendix.
 
-## Where agents trip up today
+## Why agents trip up: semantic duplication
 
 The speakers kept saying the models are smart enough. What's missing is what your best people carry in their heads: what a metric means, which source to trust, how you handle the odd case. Ali Ghodsi, Databricks' CEO, put it as AI having a context problem rather than an intelligence problem.
 
@@ -72,8 +72,6 @@ None of these need Databricks.
 4. **Measure what the work produced.** Cost per merged change or per resolved ticket tells you more than a monthly bill. If you cut costs, check that quality didn't drop with them.
 5. **Decide what stays with people.** Some decisions can't be undone. Name them, whatever the tools promise.
 6. **Ask vendors the four questions above.** The lock-in question didn't come up in Toronto, so ask whether you can take your knowledge with you. Ask whether their controls block things or only log them, and how quickly a revoked permission reaches their search indexes.
-
-*Co-written with Claude.*
 
 ## Appendix: Databricks in more detail
 
